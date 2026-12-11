@@ -406,10 +406,6 @@ function App() {
               </div>
             </button>
           ))}
-
-          <p className="demo-note">
-            Demo data only — availability is not real.
-          </p>
         </section>
       )}
 
